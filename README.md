@@ -8,16 +8,16 @@ Guardians, and restore the balance of Encantadia.
 
 ## Team
 
-| Member | Role | Main contributions |
-|---|---|---|
-| _[name]_ | Project Leader / Game Designer | _[fill in]_ |
-| _[name]_ | Java / OOP Developer | _[fill in]_ |
-| _[name]_ | Gameplay Developer | _[fill in]_ |
-| _[name]_ | Account Management Developer | _[fill in]_ |
-| _[name]_ | UI/UX Designer | _[fill in]_ |
-| _[name]_ | QA Tester / Documentation Lead | _[fill in]_ |
+| Member | Role |
+|---|---|
+| Grace C. Revadenera | Project Leader / Game Designer |
+| Reggie B. Magbuhos | Java / OOP Developer |
+| Angelica D. Bergado | Gameplay Developer |
+| Rob Joseph B. Javier | Account Management Developer |
+| Khent Azlee H. Capuno | UI/UX Designer |
+| Adrian B. Coredero | QA Tester / Documentation Lead |
 
-Repository link: _[paste the GitHub link here]_
+Repository link: [https://github.com/Rykoshay/GemBrickBreakers]
 
 ## Game modes
 
