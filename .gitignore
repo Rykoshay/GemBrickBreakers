@@ -1,0 +1,11 @@
+# Mga na-compile at gawa ng IDE
+*.class
+out/
+bin/
+.idea/
+*.iml
+.vscode/
+
+# Mga file ng datos na ginagawa ng laro (may laman ng account ng mga manlalaro)
+gembreakers_players.txt
+gembreakers_settings.txt
