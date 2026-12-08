@@ -11,11 +11,11 @@ Guardians, and restore the balance of Encantadia.
 | Member | Role |
 |---|---|
 | Grace C. Revadenera | Project Leader / Game Designer |
-| Reggie B. Magbuhos | Java / OOP Developer |
-| Angelica D. Bergado | Gameplay Developer |
-| Rob Joseph B. Javier | Account Management Developer |
-| Khent Azlee H. Capuno | UI/UX Designer |
-| Adrian B. Coredero | QA Tester / Documentation Lead |
+| Reggie B. Magbuhos | Java, OOP Account Management Developer |
+| Angelica D. Bergado |  QA Tester / Documentation Lead |
+| Rob Joseph B. Javier | Grapic Developer / UI/UX Designer |
+| Khent Azlee H. Capuno | Gameplay Developer |
+| Adrian B. Coredero | Testing and Debugging Assistant |
 
 Repository link: [https://github.com/Rykoshay/GemBrickBreakers]
 
